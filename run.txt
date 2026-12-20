@@ -1,0 +1,12 @@
+muse-inference serve \
+  --host 0.0.0.0 \
+  --port 1234 \
+  --context 65536 \
+  --default-max-tokens 16384 \
+  --concurrency 1 \
+  --prefix-cache-entries 4 \
+  --prefix-checkpoint-prompt-end every \
+  --kv-storage q4_gs32_zpf16 \
+  --dflash \
+  --dflash-n-draft 15 \
+  --helion-kernels
