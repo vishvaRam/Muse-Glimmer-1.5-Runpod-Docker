@@ -1,5 +1,8 @@
 # Muse Glimmer 1.5 — Muse Inference Docker Server (RunPod)
 
+[![Docker Image](https://img.shields.io/badge/Docker-vishva123%2Fmuse--inference-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/vishva123/muse-inference)
+[![RunPod Template](https://img.shields.io/badge/RunPod-One--Click%20Template-673AB7)](https://console.runpod.io/hub/template/0lc388oa3f?ref=iabrlp7z)
+
 A lightweight, vLLM-style Docker setup for serving **Meta Muse Glimmer 1.5 (`glimmer_1_5`)** using **Muse Inference** (ExecuTorch CUDA backend) on 24 GB NVIDIA GPUs such as the **RTX 3090**.
 
 All server configuration is passed via CLI flags in the container start command—no `.env` file or environment variable overrides required.
